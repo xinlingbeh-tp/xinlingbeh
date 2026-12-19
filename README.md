@@ -1,4 +1,4 @@
-### Hi, I'm [Your Name] 👋
+### Hi, I'm Xin Ling 👋
 Final-year **Big Data & Analytics** student in Singapore, aspiring to join **SUTD's Computer Science and Design (CSD)** programme. 
 
 * 📊 **Interests:** Data Analytics, Business Intelligence, FinTech & Human-Centred Design
